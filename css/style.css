@@ -51,9 +51,13 @@ nav{
 }
 
 nav .logo{
-    width: 60px;
+    height: auto;
+    width: auto;
+    max-height: 60px;
+    max-width: 250px;
     margin: 2vh;
-    margin-left: 8%;
+    margin-left: 4%;
+
 }
 
 nav ul li{
@@ -474,7 +478,8 @@ nav ul li a{
 }
 
 .abt-text{
-    width: 500px;
+    width: 400px;
+    color: #d3d3d3;
 }
 
 .abt-text h1{
